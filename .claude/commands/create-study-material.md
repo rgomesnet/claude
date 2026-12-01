@@ -1,0 +1,1 @@
+../../create-study-material.prompt.md
